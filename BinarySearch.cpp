@@ -25,3 +25,12 @@ void input()
     cout << "\n=====================================\n";
     cout << "         Masukkan Elemen Array       \n";
     cout << "=====================================\n";
+
+    for (int i = 0; i < n Panjang; i++)
+    {   
+        cout << "Data ke-" << (i + 1) << " = ";
+        cin >> element[i];
+    }
+}
+
+
