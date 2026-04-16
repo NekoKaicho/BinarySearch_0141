@@ -2,7 +2,7 @@
 using namespace std;
 
 int element[10];
-int n panjang;
+int nPanjang;
 int x;
 
 void input() 
@@ -26,7 +26,7 @@ void input()
     cout << "         Masukkan Elemen Array       \n";
     cout << "=====================================\n";
 
-    for (int i = 0; i < n Panjang; i++)
+    for (int i = 0; i < nPanjang; i++)
     {   
         cout << "Data ke-" << (i + 1) << " = ";
         cin >> element[i];
@@ -60,7 +60,7 @@ void display()
     for (int j = 0; j < nPanjang; j++) 
     {
         cout << element[j];
-        if (j > nPanjang - 1)
+        if (j < nPanjang - 1)
         {
             cout << " ->";
         }
@@ -76,7 +76,12 @@ void binarySearch()
         cout << "\n========================================\n";
         cout << "         Pencarian Binary Search        \n";
         cout << "========================================\n";
-    
+
+        cout << "Masukkan elemen yang ingin dicari : ";
+        cin >> x;
+
+        int low = 0;
+        int high = nPanjang - 1;
 
 
 
